@@ -1,0 +1,6 @@
+{
+  "name": "Meridian Data Plane",
+  "description": "Multi-tenant analytics data access layer enforcing attribute-based access control (ABAC), policy evaluation, column masking, and compliance audit logging.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
